@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <meta name="description" content="Welcome to my professional portfolio. Showcasing my projects and web development journey.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="cursor-blob" id="blob"></div>
+    <div class="cursor-blob-blur"></div>
+
+    <nav class="navbar">
+        <div class="logo">Port<span>folio.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <h1>Hello, I'm a <span class="gradient-text">Web Developer</span></h1>
+                <p>Welcome to my personal slice of the internet. I build beautiful and dynamic user interfaces.</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn primary">View Work</a>
+                    <a href="#contact" class="btn secondary">Get in Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <h2>About Me</h2>
+            <div class="glass-card">
+                <p>I am a passionate web developer learning and building with modern web technologies. This site is deployed using GitHub Pages as part of my internship tasks to demonstrate proficiency in version control and static hosting.</p>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section">
+            <h2>Featured Projects</h2>
+            <div class="project-grid">
+                <div class="project-card glass-card">
+                    <h3>Project 1</h3>
+                    <p>A web application built using HTML, CSS, and JS.</p>
+                    <a href="#" class="project-link">Learn More →</a>
+                </div>
+                <div class="project-card glass-card">
+                    <h3>Project 2</h3>
+                    <p>An interactive UI showcasing smooth micro-animations.</p>
+                    <a href="#" class="project-link">Learn More →</a>
+                </div>
+                <div class="project-card glass-card">
+                    <h3>Project 3</h3>
+                    <p>Deployment of a static site to GitHub pages.</p>
+                    <a href="#" class="project-link">Learn More →</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <h2>Let's Connect</h2>
+        <p>Feel free to reach out for collaborations or just a friendly hello.</p>
+        <a href="mailto:contact@example.com" class="btn primary">Send Email</a>
+        <p class="copyright">© 2026 My Portfolio. Built with vanilla web tech.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
